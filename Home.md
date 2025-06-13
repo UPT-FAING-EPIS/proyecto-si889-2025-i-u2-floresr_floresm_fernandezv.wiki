@@ -345,18 +345,3 @@ El desarrollo del sistema seguirá una jerarquía de implementación basada en l
 - **Fortalecer la seguridad del sistema**: Se recomienda realizar auditorías de seguridad periódicas y aplicar controles avanzados para prevenir vulnerabilidades y proteger la información confidencial.
 
 ---
-
-# Bibliografía
-
-- Domínguez Vázquez, M. J. (2022). *Estructura argumental del nombre: Generación automática*. Estudios de Lingüística, 55(110), 732–761. https://doi.org/10.4067/S0718-09342022000300732  
-- Rovira Esteva, S. (2024). *Base de datos con información detallada sobre las características de 51 diccionarios digitales de chino en función de 34 parámetros de análisis*. DataCite. https://doi.org/10.34810/data1405
-
----
-
-# Webgrafía
-
-- ¿Qué es un diccionario de datos y por qué es importante?  
-https://datos.gob.es/es/blog/que-es-un-diccionario-de-datos-y-por-que-es-importante  
-
-- ¿Qué es un Data Dictionary?  
-https://reveland.es/que-es-un-data-dictionary-definicion-y-ejemplos/  
