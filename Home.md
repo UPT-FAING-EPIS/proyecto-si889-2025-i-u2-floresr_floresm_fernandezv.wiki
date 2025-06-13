@@ -28,125 +28,335 @@
 
 ---
 
-## Aplicación para la Generación Automatizada de un Diccionario de Datos
+
+## Aplicación para la Generación Automatizada de un Diccionario de Datos</em>
 ### Documento de Visión
+**Versión 2.0**
 
-#### Versión 1.0
+**INDICE GENERAL**
+#
+[1.	Introducción](#_Toc52661346)
 
----
+1.1	Propósito
 
-## ÍNDICE GENERAL
-1. [Introducción](#1-introducción)  
-   1.1 [Propósito](#11-propósito)  
-   1.2 [Alcance](#12-alcance)  
-   1.3 [Definiciones, Siglas y Abreviaturas](#13-definiciones-siglas-y-abreviaturas)  
-   1.4 [Referencias](#14-referencias)  
-   1.5 [Visión General](#15-visión-general)  
-2. [Posicionamiento](#2-posicionamiento)  
-   2.1 [Oportunidad de negocio](#21-oportunidad-de-negocio)  
-   2.2 [Definición del problema](#22-definición-del-problema)  
-3. [Descripción de los interesados y usuarios](#3-descripción-de-los-interesados-y-usuarios)  
-4. [Vista General del Producto](#4-vista-general-del-producto)  
-5. [Características del producto](#5-características-del-producto)  
-6. [Restricciones](#6-restricciones)  
-7. [Rangos de calidad](#7-rangos-de-calidad)  
-8. [Precedencia y Prioridad](#8-precedencia-y-prioridad)  
+1.2	Alcance
 
----
+1.3	Definiciones, Siglas y Abreviaturas
 
-## 1. Introducción
+1.4	Referencias
 
-### 1.1 Propósito
-Este documento presenta la visión del proyecto **"Aplicación para la Generación Automatizada de un Diccionario de Datos"**. Su objetivo es desarrollar una herramienta que permita extraer, organizar, visualizar y generar la estructura de un diccionario de datos de forma rápida y precisa. La aplicación facilitará la documentación y el análisis de los datos, ayudando a estudiantes, desarrolladores y administradores de bases de datos.
+1.5	Visión General
 
-### 1.2 Alcance
-El sistema se encargará de:
-- Desarrollo de una aplicación web para la generación automatizada de diccionarios de datos.
-- Compatibilidad con bases de datos relacionales (MySQL, SQL Server) con posibilidad de ampliar soporte.
-- Extracción automática de metadatos (tablas, columnas, claves, etc.).
-- Exportación en formatos PDF y Word.
-- Interfaz amigable para usuarios técnicos y estudiantes.
-- Funcionalidades de seguridad básicas.
+[2.	Posicionamiento](#_Toc52661347)
 
-### 1.3 Definiciones, Siglas y Abreviaturas
-- **Diccionario de Datos:** Documento que describe la estructura de una base de datos.
-- **ERD:** Entity-Relationship Diagram.
+2.1	Oportunidad de negocio
 
-### 1.4 Referencias
-- *An Introduction to Database Systems*, C.J. Date (8ª ed.)
-- *Fundamentals of Database Systems*, Elmasri & Navathe (7ª ed.)
+2.2	Definición del problema
 
-### 1.5 Visión General
-El sistema será una aplicación web para generar automáticamente diccionarios de datos, permitiendo visualizar entidades, atributos y relaciones mediante diagramas y reportes exportables.
+[3.	Descripción de los interesados y usuarios](#_Toc52661348)
 
----
+3.1	Resumen de los interesados
 
-## 2. Posicionamiento
+3.2	Resumen de los usuarios
 
-### 2.1 Oportunidad de negocio
-La documentación de bases de datos es clave para el mantenimiento y escalabilidad. Actualmente, este proceso es manual y propenso a errores. La automatización mejora eficiencia y reduce errores.
+3.3	Entorno de usuario
 
-### 2.2 Definición del problema
-La falta de documentación estructurada dificulta la comprensión y mantenimiento de bases de datos. La solución es una herramienta que automatice la extracción y organización del esquema.
+3.4	Perfiles de los interesados
 
----
+3.5	Perfiles de los Usuarios
 
-## 3. Descripción de los interesados y usuarios
+3.6	Necesidades de los interesados y usuarios
 
-### 3.1 Resumen de los interesados
-- Desarrolladores de Software
-- Administradores de Bases de Datos
-- Gerentes de TI
-- Estudiantes e Investigadores
+[4.	Vista General del Producto](#_Toc52661349)
 
-### 3.2 Resumen de los usuarios
-- Analistas de Datos
-- Estudiantes e Investigadores
-- Equipos de Auditoría
+4.1	Perspectiva del producto
 
-### 3.3 Entorno de usuario
-Usuarios de distintos niveles interactuarán con la aplicación vía navegador web. Estará optimizada para facilidad de uso y comprensión.
+4.2	Resumen de capacidades
 
----
+4.3	Suposiciones y dependencias
 
-## 4. Vista General del Producto
+4.4	Costos y precios
 
-### 4.1 Perspectiva del producto
-Aplicación web con funcionalidades para generación de diccionarios de datos, exportación de reportes y visualización mediante diagramas con Mermaid.js.
+4.5	Licenciamiento e instalación
 
-### 4.2 Resumen de capacidades
-- Conexión a bases de datos
-- Extracción de metadatos
-- Exportación PDF/Word
-- Visualización de ERD
-- Módulo educativo
+[5.	Características del producto](#_Toc52661350)
 
----
+[6.	Restricciones](#_Toc52661351)
 
-## 5. Características del producto
-- **Automatización completa**
-- **Exportación en múltiples formatos**
-- **Compatibilidad con MySQL y SQL Server**
-- **Visualización con Mermaid.js**
-- **Seguridad básica mediante roles**
+[7.	Rangos de calidad](#_Toc52661352)
 
----
+[8.	Precedencia y Prioridad](#_Toc52661353)
 
-## 6. Restricciones
-- Solo bases relacionales inicialmente.
-- Posible impacto en rendimiento con bases de datos muy grandes.
+[9.	Otros requerimientos del producto](#_Toc52661354)
 
----
+b) Estandares legales
 
-## 7. Rangos de calidad
-- Precisión: 99.9%
-- Interfaz intuitiva y responsiva
-- Soporte multilenguaje
+c) Estandares de comunicación	](#_toc394513800)37
+
+d) Estandaraes de cumplimiento de la plataforma	](#_toc394513800)42
+
+e) Estandaraes de calidad y seguridad	](#_toc394513800)42
+
+[CONCLUSIONES](#_Toc52661355)
+
+[RECOMENDACIONES](#_Toc52661356)
+
+[BIBLIOGRAFIA](#_Toc52661357)
+
+[WEBGRAFIA](#_Toc52661358)
+
+
+<div style="page-break-after: always; visibility: hidden">\pagebreak</div>
+
+**<u>Informe de Visión</u>**
+
+# 1. Introducción
+
+## 1.1 Propósito
+
+El propósito de este proyecto es diseñar e implementar una plataforma web que permita la generación automática de diccionarios de datos, extrayendo directamente la estructura y metadatos de bases de datos relacionales y no relacionales.
+
+Con esta herramienta se busca facilitar la organización, análisis y documentación de los datos, reduciendo significativamente el tiempo requerido para elaborar diccionarios técnicos, asegurando consistencia y mejorando la comprensión de los sistemas de información en desarrollo o mantenimiento. Esta solución será especialmente útil en contextos donde la trazabilidad y claridad en la estructura de la base de datos es crítica para el trabajo colaborativo y la toma de decisiones.
+
+## 1.2 Alcance
+
+- Compatibilidad inicial con bases de datos relacionales y no relacionales  
+- Permitir la extracción automática de metadatos (tablas, columnas, tipos de datos, claves primarias/foráneas, etc.)  
+- Generación del diccionario de datos estructurado y exportable en formatos como PDF y Word  
+- Inclusión de una interfaz de usuario amigable, orientada tanto a usuarios técnicos como estudiantes  
+- Implementación de funcionalidades básicas de seguridad para proteger el acceso a la información  
+- Mejora en los procesos de documentación, mantenimiento y comprensión de estructuras de bases de datos
+
+## 1.3 Definiciones, Siglas y Abreviaturas
+
+- **Diccionario de Datos**: Documento que describe la estructura de una base de datos, incluyendo sus entidades, atributos y relaciones  
+- **ERD (Entity-Relationship Diagram)**: Representación gráfica de las relaciones entre entidades en una base de datos
+
+## 1.4 Visión General
+
+El sistema será una aplicación diseñada para asistir a desarrolladores, administradores de bases de datos y estudiantes en la generación automática de diccionarios de datos. Su principal funcionalidad será extraer y organizar la estructura de bases de datos relacionales y no relacionales, permitiendo una documentación técnica clara, ordenada y eficiente.
+
+Esta herramienta simplificará el análisis estructural de las bases de datos, permitiendo identificar tablas, campos, tipos de datos, relaciones y colecciones, entre otros elementos clave. Además, ofrecerá opciones para exportar la información generada, facilitando su uso en informes, auditorías, mantenimientos y proyectos académicos.
 
 ---
 
-## 8. Precedencia y Prioridad
-- Alta: Generación, compatibilidad, exportación
-- Media: Personalización, reportes avanzados
-- Baja: Integración BI, soporte adicional SQL
+# 2. Posicionamiento
 
+## 2.1 Oportunidad de negocio
+
+La documentación de bases de datos es fundamental para la escalabilidad, mantenimiento y auditoría de sistemas de información. Sin embargo, muchos desarrolladores y estudiantes de bases de datos deben realizar este proceso manualmente, lo que consume tiempo y aumenta la probabilidad de errores. Una aplicación que automatice este proceso mejorará la eficiencia y agilización en la documentación de bases de datos.
+
+## 2.2 Definición del problema
+
+En muchos entornos académicos y profesionales, los sistemas de bases de datos carecen de documentación técnica actualizada y estructurada, lo cual dificulta su comprensión, análisis e integración, especialmente para nuevos desarrolladores, administradores o equipos de mantenimiento.
+
+La ausencia de un diccionario de datos automatizado genera retrasos en los procesos de desarrollo, migración y soporte, ya que obliga a realizar revisiones manuales para entender la estructura de la base de datos. Además, este problema se agrava al trabajar con múltiples motores de bases de datos, tanto relacionales como no relacionales, que requieren enfoques distintos para su documentación.
+
+Este problema puede resolverse mediante el desarrollo de una herramienta que extraiga automáticamente la información del esquema de la base de datos, incluyendo tablas, campos, relaciones, tipos de datos o colecciones, y la presente de forma clara, estructurada y exportable. Así, se optimiza la gestión del conocimiento sobre los sistemas de información y se facilita el trabajo colaborativo, el mantenimiento y la toma de decisiones.
+
+---
+
+# 3. Vista General del Producto
+
+## 3.1 Resumen de los interesados
+
+Los interesados en este proyecto son las personas o grupos que se verán beneficiados con la implementación de la plataforma para la generación automatizada de diccionarios de datos. Cada uno de ellos cumple un rol clave en el desarrollo, uso y mejora continua del sistema. Los principales interesados en la aplicación son:
+
+### Desarrolladores:
+- Requieren herramientas que les permitan comprender rápidamente la estructura de bases de datos existentes  
+- Utilizarán el diccionario de datos para facilitar la integración de sistemas, refactorización de código y documentación técnica  
+- Se beneficiarán al documentar de forma automática las estructuras de base de datos de sus proyectos académicos  
+
+### Estudiantes:
+- Se beneficiarán al documentar de forma automática las estructuras de base de datos de sus proyectos académicos  
+- Aprenderán buenas prácticas en la representación y análisis de esquemas de datos  
+
+### Administradores de Bases de Datos:
+- Necesitan mantener documentación actualizada para mejorar la gestión, auditoría y mantenimiento de sistemas  
+- Utilizarán la herramienta para exportar información estructurada en formatos como PDF, Excel o JSON  
+
+### Coordinadores Académicos y Docentes:
+- Promoverán el uso de herramientas que fomenten la estandarización y la calidad de la documentación técnica  
+- Mejorarán los procesos de enseñanza al disponer de herramientas prácticas para el análisis de estructuras de datos  
+
+## 3.2 Resumen de los usuarios
+
+### Estudiantes:
+- Utilizarán la aplicación para documentar automáticamente las estructuras de bases de datos empleadas en sus proyectos académicos  
+- Accederán a funcionalidades que permiten visualizar tablas, relaciones, colecciones, atributos y tipos de datos  
+- Podrán exportar diccionarios de datos en formatos como PDF, Excel o JSON y consultar su historial de generación  
+
+### Docentes:
+- Usarán la plataforma para verificar la correcta documentación de las bases de datos en trabajos y prácticas  
+- Evaluarán la calidad técnica y la organización de los diccionarios generados según criterios académicos  
+- Podrán acceder a reportes sobre el uso de la herramienta y su impacto en la mejora de las competencias en bases de datos  
+
+### Administradores del Sistema:
+- Serán responsables de configurar y mantener la plataforma  
+- Supervisarán la integración con diferentes motores de bases de datos (MySQL, SQL Server, MongoDB, etc.)  
+
+## 3.3 Entorno de usuario
+
+El sistema debe proporcionar una experiencia intuitiva y accesible, que permita a los usuarios generar y gestionar diccionarios de datos con facilidad. Sus principales características son:
+
+- Accesibilidad multiplataforma  
+- Interfaz fácil de usar  
+- Procesamiento eficiente  
+- Seguridad y privacidad  
+
+## 3.4 Perfiles de los interesados
+
+### Docentes:
+- Interés: Mejorar la documentación técnica en proyectos de bases de datos  
+- Expectativas: Herramienta que estandarice los diccionarios generados  
+- Beneficio esperado: Mejora en el proceso de enseñanza y calidad de informes  
+
+### Coordinadores Académicos:
+- Interés: Elevar el nivel de documentación técnica  
+- Expectativas: Acceder a reportes e indicadores sobre el uso del sistema  
+
+### Estudiantes:
+- Interés: Facilitar la generación de documentación técnica  
+- Expectativas: Resultados exportables, precisos y organizados  
+- Beneficio esperado: Ahorro de tiempo y fortalecimiento de competencias  
+
+## 3.5 Perfiles de los usuarios
+
+### Docentes:
+- Supervisión y evaluación de diccionarios  
+- Optimización del aprendizaje  
+- Monitoreo del progreso estudiantil  
+
+### Estudiantes:
+- Documentación automatizada  
+- Comprensión estructural  
+- Aprendizaje práctico  
+
+## 3.6 Necesidades de los interesados y usuarios
+
+### Docentes:
+- Evaluar estructuras mediante documentación automatizada  
+- Mejorar el aprendizaje en modelado relacional  
+- Esperar diccionarios normalizados y comprensibles  
+
+### Estudiantes:
+- Generar automáticamente diccionarios desde sus modelos  
+- Reducir el tiempo de documentación manual  
+- Mejorar comprensión y presentación de sus trabajos  
+
+
+# 4. Estudio de Factibilidad
+
+## 4.1 Perspectiva del producto
+El sistema será una aplicación que permitirá la generación automatizada de diccionarios de datos, proporcionando una solución eficiente para la documentación y análisis de la estructura de bases de datos. También incluirá funcionalidades avanzadas para la exportación en diferentes formatos.
+
+## 4.2 Resumen de capacidades
+El sistema permitirá la conexión con bases de datos relacionales y no relacionales, la extracción automática de su estructura, la generación de diccionarios en diversos formatos, y contará con una interfaz optimizada para la visualización y exportación de información.
+
+## 4.3 Suposiciones y dependencias
+- La aplicación requerirá conexión a Internet estable para su funcionamiento óptimo en la nube.  
+- Se dependerá de la estructura de la base de datos, por lo que bases de datos mal diseñadas podrían afectar la calidad del diccionario generado.  
+- Se prevé que los usuarios tendrán conocimientos básicos de bases de datos para interpretar la documentación generada correctamente.
+
+## 4.4 Costos y precios
+
+| **Categoría**           | **Costo Total (S/)** |
+|-------------------------|----------------------|
+| Costos generales        | 500                  |
+| Costos operativos       | 1,650                |
+| Costos del ambiente     | 750                  |
+| Costos de personal      | 10,200               |
+| **Total**               | **13,100**           |
+
+## 4.5 Licenciamiento e instalación
+El sistema será desarrollado con tecnologías de código abierto y bajo una licencia que permita su uso académico y su futura escalabilidad. Para reducir costos de mantenimiento, la plataforma estará alojada en la nube y será accesible desde cualquier dispositivo con conexión a internet.
+
+---
+
+# 5. Características del producto
+
+- **Automatización completa**: Generación automática de diccionarios de datos con extracción directa de bases de datos.  
+- **Exportación flexible**: Soporte para múltiples formatos como PDF, por ejemplo.  
+- **Compatibilidad con bases de datos**: Soportará bases de datos relacionales y no relacionales.  
+- **Seguridad avanzada**: Protección de datos mediante cifrado y autenticación basada en roles.
+
+---
+
+# 6. Restricciones
+
+- El rendimiento puede verse afectado con bases de datos extremadamente grandes.  
+- **Dependencia de servicios externos**: Algunas funcionalidades, como la exportación de documentos o integración con plataformas de documentación requerirán el uso de servicios o bibliotecas de terceros.  
+- **Requisitos del servidor**: El sistema deberá implementarse en un entorno compatible con ASP.NET Core, lo que limita su despliegue a servidores con dicha compatibilidad.
+
+---
+
+# 7. Rangos de Calidad
+
+- **Precisión en la extracción de datos**: La aplicación deberá lograr una fidelidad superior al 95 % en la interpretación de la estructura de la base de datos, incluyendo tablas, relaciones, tipos de datos y restricciones.  
+- **Velocidad de procesamiento**: El tiempo promedio para generar un diccionario de datos a partir de una base de datos de tamaño estándar no deberá superar los 5 segundos.  
+- **Seguridad y privacidad**: El sistema implementará mecanismos de autenticación segura y cifrado de datos para proteger la información de las bases analizadas y de los usuarios.  
+- **Interfaz intuitiva**: La plataforma contará con una interfaz amigable y accesible, diseñada para facilitar su uso por parte de estudiantes y desarrolladores sin necesidad de capacitación técnica avanzada.
+
+---
+
+# 8. Precedencia y Prioridad
+
+El desarrollo del sistema seguirá una jerarquía de implementación basada en la criticidad de cada funcionalidad para cumplir con los objetivos del proyecto:
+
+- **Extracción de base de datos**: Esta funcionalidad será priorizada, ya que constituye el núcleo del sistema. Incluirá la obtención automática de tablas, campos, tipos de datos, relaciones y restricciones desde el motor de base de datos.  
+- **Exportación del diccionario de datos**: Se desarrollará la opción de exportar el diccionario en diferentes formatos, facilitando su integración en procesos de documentación o presentaciones.  
+- **Optimización de rendimiento**: De manera continua, se realizarán ajustes para mejorar la velocidad de procesamiento, consumo de recursos y escalabilidad del sistema.
+
+---
+
+# 9. Otros requerimientos del producto
+
+### a) Estándares legales
+- **Cumplimiento de la privacidad**: La aplicación garantizará la protección de la información procesada, asegurando que los datos extraídos de documentos o bases de datos no se compartan sin autorización previa del usuario.  
+- **Propiedad Intelectual**: Se respetarán los derechos de autor y condiciones de uso de plataformas integradas como GitHub. La aplicación no recopilará datos de forma automatizada sin consentimiento y se ajustará a los términos de servicio correspondientes.
+
+### b) Estándares de comunicación
+- **Protocolos de Internet**: Toda la comunicación entre cliente y servidor se realizará mediante el protocolo seguro HTTPS. Se implementará el estándar OAuth 2.0 para autenticación segura cuando sea necesaria la integración con servicios externos.  
+- **Compatibilidad con Navegadores**: La plataforma será compatible con navegadores modernos como Google Chrome, Mozilla Firefox, Safari y Microsoft Edge.
+
+### c) Estándares de cumplimiento de la plataforma
+- Compatible con los principales navegadores web y sistemas operativos.  
+- Diseño responsivo para su correcto funcionamiento en dispositivos móviles y de escritorio.
+
+### d) Estándares de calidad y seguridad
+- **Pruebas de Seguridad**: Se realizarán auditorías y pruebas periódicas para detectar vulnerabilidades como inyecciones SQL, accesos no autorizados o posibles ataques de denegación de servicio (DDoS).  
+- **Cifrado de Datos**: Los datos sensibles, como credenciales de usuario y documentos procesados, serán protegidos mediante cifrado SSL/TLS, asegurando la confidencialidad y la integridad de la información.
+
+---
+
+# Conclusiones
+
+- **Automatización efectiva de documentación**: La aplicación permite automatizar la generación de documentación técnica de bases de datos, lo que simplifica considerablemente su gestión, mantenimiento y análisis.  
+- **Utilidad académica y profesional**: El sistema representa una herramienta valiosa tanto para estudiantes como para profesionales, al facilitar la creación rápida y precisa de reportes documentados.  
+- **Visualización y comprensión mejorada**: La integración de herramientas de visualización y opciones de exportación contribuye significativamente a una mejor comprensión de las estructuras y relaciones en las bases de datos.  
+- **Escalabilidad asegurada**: La arquitectura del sistema permite incorporar nuevas funcionalidades en el futuro, garantizando su crecimiento y adaptación a nuevas necesidades o tecnologías.
+
+---
+
+# Recomendaciones
+
+- **Optimizar rendimiento en bases de datos extensas**: Es recomendable refinar los algoritmos de extracción y procesamiento para asegurar un rendimiento estable en entornos con grandes volúmenes de datos.  
+- **Implementar capacitación y tutoriales interactivos**: Desarrollar materiales educativos, como guías paso a paso o tutoriales visuales, facilitará la adopción por parte de nuevos usuarios sin experiencia previa.  
+- **Fortalecer la seguridad del sistema**: Se recomienda realizar auditorías de seguridad periódicas y aplicar controles avanzados para prevenir vulnerabilidades y proteger la información confidencial.
+
+---
+
+# Bibliografía
+
+- Domínguez Vázquez, M. J. (2022). *Estructura argumental del nombre: Generación automática*. Estudios de Lingüística, 55(110), 732–761. https://doi.org/10.4067/S0718-09342022000300732  
+- Rovira Esteva, S. (2024). *Base de datos con información detallada sobre las características de 51 diccionarios digitales de chino en función de 34 parámetros de análisis*. DataCite. https://doi.org/10.34810/data1405
+
+---
+
+# Webgrafía
+
+- ¿Qué es un diccionario de datos y por qué es importante?  
+https://datos.gob.es/es/blog/que-es-un-diccionario-de-datos-y-por-que-es-importante  
+
+- ¿Qué es un Data Dictionary?  
+https://reveland.es/que-es-un-data-dictionary-definicion-y-ejemplos/  
